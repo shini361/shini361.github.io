@@ -1,0 +1,13 @@
+{
+  "name": "Payload.json",
+  "description": "Payload.json",
+  "payloads": [
+    {
+      "name": "kstuff",
+      "version": "1.01",
+      "description": "Kstuff NG 1.01 per PS5",
+      "url": "https://github.com",
+      "sha256": "44eccc2eb8e7869f5d89bb0092970ba1ef9aa0a66f7d31c46c68ba533b69a44c"
+    }
+  ]
+}
